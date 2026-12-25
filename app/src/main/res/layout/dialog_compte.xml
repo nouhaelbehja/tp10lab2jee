@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingStart="24dp" android:paddingEnd="24dp" android:paddingBottom="16dp">
+        <TextView style="@style/FieldLabel" android:labelFor="@+id/champ_titulaire" android:text="Titulaire" />
+        <EditText android:id="@+id/champ_titulaire" style="@style/FieldInput"
+            android:inputType="textPersonName|textCapWords" android:maxLength="100" />
+        <TextView style="@style/FieldLabel" android:labelFor="@+id/champ_agence" android:text="Agence" />
+        <EditText android:id="@+id/champ_agence" style="@style/FieldInput"
+            android:inputType="textCapWords" android:maxLength="80" />
+        <TextView style="@style/FieldLabel" android:labelFor="@+id/champ_solde" android:text="Solde" />
+        <EditText android:id="@+id/champ_solde" style="@style/FieldInput"
+            android:inputType="numberDecimal" android:maxLength="15" />
+        <TextView style="@style/FieldLabel" android:labelFor="@+id/champ_devise" android:text="Devise" />
+        <Spinner android:id="@+id/champ_devise" style="@style/FieldInput" android:entries="@array/devises" />
+        <TextView style="@style/FieldLabel" android:labelFor="@+id/champ_date" android:text="Date de création" />
+        <Button android:id="@+id/champ_date" style="@style/AtlasButton"
+            android:layout_width="match_parent" android:layout_height="48dp" android:gravity="center_vertical|start" />
+        <TextView style="@style/FieldLabel" android:labelFor="@+id/champ_type" android:text="Type de compte" />
+        <Spinner android:id="@+id/champ_type" style="@style/FieldInput" android:entries="@array/types" />
+        <Switch android:id="@+id/champ_actif" style="@style/FieldInput" android:text="Compte actif" />
+    </LinearLayout>
+</ScrollView>
